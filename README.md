@@ -5,7 +5,7 @@ ARCTIC DRIVE VR - v0.1.8
 
 
 
-CONTROLS (gameplay - the VR controllers are a gamepad for the game, its own gamepad layout)
+CONTROLS VR controllers layout
 -
   Left stick ............. walk (where you look) / steer
   
