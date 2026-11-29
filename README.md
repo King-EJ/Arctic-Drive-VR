@@ -1,6 +1,8 @@
 ARCTIC DRIVE VR - v0.1.8
 ========================
 
+tested in single player
+
 <img width="1658" height="949" alt="Arctic Drive" src="https://github.com/user-attachments/assets/cf89614b-a66a-4402-b110-afd88452a3f0" />
 
 
